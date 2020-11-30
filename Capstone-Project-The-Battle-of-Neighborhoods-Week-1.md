@@ -14,4 +14,4 @@ Neighborhood Population.
 
 Neighborhood median income.
 
-These data points will help the client find the neighborhood best suited for the new studio.
+We will gather these data set from Foursquare, HomeSnacks, Wikipedia. These data points will help the client find the neighborhood best suited for the new studio.
